@@ -40,3 +40,75 @@ let age = 20;
 console.log(age > 18 && age < 30);
 console.log(age < 18 || age > 60);
 console.log(!(age > 18));
+
+
+//let example
+
+let name = "Disha";
+console.log(name);
+
+name = "Priya";
+console.log(name);
+
+
+//const example
+const pi = 3.14;
+
+console.log(pi);
+
+
+
+//Data Types
+
+// String
+let city = "Mumbai";
+console.log("string:", city);
+
+// Number
+let marks = 85;
+console.log("number:", marks);
+
+// Boolean
+let isStudent = true;
+console.log("boolean:", isStudent);
+
+// Undefined
+let result;
+console.log("undefined:", result);
+
+// Null
+let mobile = null;
+console.log("null:", mobile);
+
+// Array
+let fruits = ["Apple", "Mango", "Banana"];
+console.log("array:", fruits);
+
+// Object
+let student = {
+    name: "Disha",
+    age: 20
+};
+console.log("object:", student);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
